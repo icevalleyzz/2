@@ -1,11 +1,26 @@
-# 마나코 Mangayomi 확장
+# 코 사이트 모음 — Mangayomi 확장
 
-Mangayomi 앱 → 더보기 → 설정 → 탐색 → 만화 저장소 → 저장소 URL 추가:
+| 소스 | 종류 | 사이트 |
+| --- | --- | --- |
+| 마나코 | 만화 | https://007.manakor.com |
+| 툰코 | 만화(웹툰) | https://015.toonkor.net |
+| 북코 | 소설 | https://022.bookkor.com |
+
+## 설치
+
+Mangayomi → 더보기 → 설정 → 탐색에서 **만화 저장소**와 **소설 저장소**에 같은 주소를 각각 추가하세요.
 
 ```
 https://raw.githubusercontent.com/icevalleyzz/2/main/index.json
 ```
 
-- 사이트 주소가 바뀌면 소스 설정의 "사이트 주소"에 새 주소(예: `https://008.manakor.com`)를 입력하세요.
-- 성인 작품이 섞인 사이트라 NSFW 소스로 표시됩니다.
-- 실사이트 점검: `node test/live-check.mjs manga/manakor.js`
+- 만화 탭에는 마나코·툰코, 소설 탭에는 북코가 보입니다.
+- 세 사이트 모두 성인 작품이 섞여 있어 NSFW 소스로 표시됩니다.
+- 사이트 주소(앞 숫자)가 바뀌면 소스 설정의 "사이트 주소"에 새 주소를 넣으세요.
+- 툰코 목록은 사이트가 처음 보여 주는 분량(최대 240개)만 나옵니다. 분류·장르·초성 필터나 검색을 쓰세요.
+- 북코 본문은 앱의 WebView로 화면을 열어 읽어 오므로 한 화당 몇 초 걸릴 수 있습니다.
+
+## 점검 (개발용)
+
+`node test/live-check.mjs manga/manakor.js`, `node test/check-toonkor.mjs`, `node test/check-bookkor.mjs`
+(툰코·북코 점검은 linkedom, 북코 본문 점검은 Playwright + Chrome이 필요합니다.)
