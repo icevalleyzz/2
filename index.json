@@ -32,22 +32,5 @@
     "hasCloudflare": false,
     "notes": "그누보드 기반 웹툰 사이트. 목록은 사이트가 처음 보여주는 분량만 가져옵니다(분류·장르·초성 필터로 좁혀 보세요).",
     "sourceCodeUrl": "https://raw.githubusercontent.com/icevalleyzz/2/main/manga/toonkor.js?v=1.0.0"
-  },
-  {
-    "id": 318265047,
-    "name": "북코",
-    "lang": "ko",
-    "baseUrl": "https://022.bookkor.com",
-    "apiUrl": "",
-    "iconUrl": "https://raw.githubusercontent.com/icevalleyzz/2/main/icon/bookkor.png",
-    "typeSource": "single",
-    "version": "1.0.0",
-    "sourceCodeLanguage": 1,
-    "itemType": 2,
-    "isManga": false,
-    "isNsfw": true,
-    "hasCloudflare": true,
-    "notes": "Laravel + Inertia 웹소설 사이트. 본문은 앱의 WebView로 화면을 열어 읽어 옵니다.",
-    "sourceCodeUrl": "https://raw.githubusercontent.com/icevalleyzz/2/main/novel/bookkor.js?v=1.0.0"
   }
 ]

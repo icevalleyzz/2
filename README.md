@@ -8,11 +8,10 @@
 
 ## 설치
 
-Mangayomi → 더보기 → 설정 → 탐색에서 **만화 저장소**와 **소설 저장소**에 같은 주소를 각각 추가하세요.
+Mangayomi → 더보기 → 설정 → 탐색에서
 
-```
-https://raw.githubusercontent.com/icevalleyzz/2/main/index.json
-```
+- **만화 저장소**: `https://raw.githubusercontent.com/icevalleyzz/2/main/index.json` (마나코·툰코)
+- **소설 저장소**: `https://raw.githubusercontent.com/icevalleyzz/2/main/novel_index.json` (북코)
 
 - 만화 탭에는 마나코·툰코, 소설 탭에는 북코가 보입니다.
 - 소설 탭에 위 주소가 추가되지 않으면 북코 전용 주소를 쓰세요:
