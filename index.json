@@ -1,0 +1,19 @@
+[
+  {
+    "id": 543479803,
+    "name": "마나코",
+    "lang": "ko",
+    "baseUrl": "https://007.manakor.com",
+    "apiUrl": "",
+    "iconUrl": "https://raw.githubusercontent.com/icevalleyzz/2/main/icon/manakor.png",
+    "typeSource": "single",
+    "version": "1.0.0",
+    "sourceCodeLanguage": 1,
+    "itemType": 0,
+    "isManga": true,
+    "isNsfw": true,
+    "hasCloudflare": true,
+    "notes": "Laravel + Inertia 사이트. 목록/상세/뷰어 모두 X-Inertia JSON 응답을 사용합니다.",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/icevalleyzz/2/main/manga/manakor.js?v=1.0.0"
+  }
+]
