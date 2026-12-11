@@ -1,0 +1,19 @@
+[
+  {
+    "id": 318265047,
+    "name": "북코",
+    "lang": "ko",
+    "baseUrl": "https://022.bookkor.com",
+    "apiUrl": "",
+    "iconUrl": "https://raw.githubusercontent.com/icevalleyzz/2/main/icon/bookkor.png",
+    "typeSource": "single",
+    "version": "1.0.0",
+    "sourceCodeLanguage": 1,
+    "itemType": 2,
+    "isManga": false,
+    "isNsfw": true,
+    "hasCloudflare": true,
+    "notes": "Laravel + Inertia 웹소설 사이트. 본문은 앱의 WebView로 화면을 열어 읽어 옵니다.",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/icevalleyzz/2/main/novel/bookkor.js?v=1.0.0"
+  }
+]
